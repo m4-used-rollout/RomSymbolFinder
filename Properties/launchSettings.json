@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "RomSymbolFinder": {
+      "commandName": "Project",
+      "commandLineArgs": "\"G:\\Pokemon Unbound\\pokefirered 1.0.sym\"\r\n\"G:\\Pokemon Unbound\\pokefirered 1.0.gba\"\r\n\"G:\\Pokemon Unbound\\Pokemon Unbound 2.1.1.1.gba\"\r\n3DB028\r\n247094\r\n45A80C\r\n245EE0\r\n251FEE\r\n251CB8\r\n44E850\r\n254784\r\n24FC40\r\n5524C\r\n3F1CAC\r\n2350AC\r\n23654C\r\n23730C\r\n2380CC\r\n3D37A0\r\n3D3E80\r\n25D7B4\r\n259754\r\n252BC8\r\n250C04\r\n3D3740\r\n23EAC8\r\n23E558\r\n23957C\r\n239A1C\r\n2024284\r\n3005010\r\n3005008\r\n300500C\r\n2036DFC\r\n2022B4C\r\n20386AE\r\n202402C\r\n2023BCC\r\n2023BCE\r\n2023BD6\r\n2023BE4\r\n30030F0\r\n3F1CAC\r\n3D4294"
+    }
+  }
+}
